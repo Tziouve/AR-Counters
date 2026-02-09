@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5701709723210187169
+  m_GuidHigh: 4179868501591694505
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4804882204311398928
+      m_GuidHigh: 14851349198731176864
+    m_SerializedTextureGuid:
+      m_GuidLow: 4662496376462432797
+      m_GuidHigh: 12301273214639958921
+    m_Size: {x: 0.1, y: 0.07227017}
+    m_SpecifySize: 1
+    m_Name: img1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5644345781864298963
+      m_GuidHigh: 14303607746136517029
+    m_SerializedTextureGuid:
+      m_GuidLow: 982981186989966093
+      m_GuidHigh: 15670202647397670906
+    m_Size: {x: 0.1, y: 0.07226422}
+    m_SpecifySize: 1
+    m_Name: img2
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5522309197470776162
+      m_GuidHigh: 8874153175799421104
+    m_SerializedTextureGuid:
+      m_GuidLow: 5752494091388022136
+      m_GuidHigh: 4934365790274373147
+    m_Size: {x: 0.1, y: 0.07226422}
+    m_SpecifySize: 1
+    m_Name: img3
+    m_Texture: {fileID: 0}
